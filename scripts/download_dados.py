@@ -9,9 +9,11 @@ As bases NÃO são redistribuídas neste repositório. Este script:
 Arquivos esperados em ``data/``:
 - ``2026-08-01_Alvaras_-_Base_de_Dados.csv`` — Base de Alvarás da
   Prefeitura de Curitiba (CSV, separador ``;``, codificação ``latin1``).
-  Portal de Dados Abertos de Curitiba: https://dadosabertos.curitiba.pr.gov.br/
+  Portal de Dados Abertos de Curitiba:
+  https://dadosabertos.curitiba.pr.gov.br/conjuntodado/detalhe/?chave=be211e1f-cff5-44cb-9aaa-1be6b9ec3811
 - ``DIVISA_DE_BAIRROS.shp`` (+ ``.dbf``, ``.prj``, ``.shx`` etc., todos na
-  mesma pasta) — shapefile Divisa de Bairros do IPPUC.
+  mesma pasta) — shapefile Divisa de Bairros do IPPUC:
+  https://www.ippuc.org.br/geodownloads/geo.htm
 
 Depois de colocar os arquivos em ``data/``, abra
 ``notebooks/tcc_batel.ipynb`` e ajuste os caminhos marcados com ``# AJUSTAR``
@@ -26,7 +28,8 @@ DATA_DIR = BASE_DIR / "data"
 ARQUIVOS = {
     "2026-08-01_Alvaras_-_Base_de_Dados.csv": (
         "Base de Alvarás — Prefeitura de Curitiba, "
-        "Portal de Dados Abertos: https://dadosabertos.curitiba.pr.gov.br/"
+        "Portal de Dados Abertos: "
+        "https://dadosabertos.curitiba.pr.gov.br/conjuntodado/detalhe/?chave=be211e1f-cff5-44cb-9aaa-1be6b9ec3811"
     ),
     "DIVISA_DE_BAIRROS.shp": (
         "Divisa de Bairros — IPPUC (shapefile; baixe também .dbf, .prj e .shx)"

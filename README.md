@@ -42,8 +42,8 @@ Depois, abra `notebooks/tcc_batel.ipynb` (também roda no Google Colab).
 
 Os dados brutos não são redistribuídos neste repositório. Eles são baixados diretamente das fontes:
 
-- **Base de Alvarás:** Prefeitura de Curitiba, [Portal de Dados Abertos](https://www.curitiba.pr.gov.br/servicos/portal-de-dados-abertos/adote-uma-arvore/643). Licença: [verificar e preencher].
-- **Perfil do bairro:** IPPUC, [link]. Termos: [verificar e preencher].
+- **Base de Alvarás:** Prefeitura de Curitiba, [Portal de Dados Abertos — Base de Alvarás](https://dadosabertos.curitiba.pr.gov.br/conjuntodado/detalhe/?chave=be211e1f-cff5-44cb-9aaa-1be6b9ec3811). Licença: [verificar e preencher].
+- **Perfil do bairro:** IPPUC, [Divisa de Bairros — Geodownloads](https://www.ippuc.org.br/geodownloads/geo.htm). Termos: [verificar e preencher].
 - **Índice FipeZAP Comercial:** [Fipe](https://www.fipe.org.br). Termos: [verificar e preencher]. Os valores usados são citados nas análises.
 
 ## Resultados
