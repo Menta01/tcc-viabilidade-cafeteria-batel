@@ -48,7 +48,10 @@ Os dados brutos não são redistribuídos neste repositório. Eles são baixados
 
 ## Resultados
 
-Foram identificadas **21 cafeterias concorrentes** no Batel (CNAE 5611-2/03 como atividade principal, validadas dentro do polígono oficial do bairro). O ponto de equilíbrio é de **~21 vendas por dia** (637/mês, R$ 33.105,72/mês), com custos fixos de R$ 18.208,14/mês — aluguel de 60 m² a R$ 70,20/m², média de salas comerciais no Batel.
+- **21 cafeterias concorrentes** em atividade no Batel, com CNAE 5611-2/03 como atividade principal (ou como secundária, desde que a atividade principal fosse do ramo de alimentação), após validação geográfica dentro dos limites oficiais do bairro (IPPUC). O número de estabelecimentos plotados no mapa é menor que o total, porque alguns endereços não foram geocodificados até o número exato — nesses casos, o ponto foi posicionado no trecho correspondente da via.
+- **Custo de ocupação de R$ 70,20/m²**, média de três salas comerciais de porte comparável (80–120 m²) anunciadas no ZAP Imóveis e na OLX em ago/2026.
+- **Ponto de Equilíbrio de 637 vendas/mês, ~21 vendas por dia** (faturamento mínimo de R$ 33.105,72/mês): aluguel de 60 m² a R$ 4.212,00/mês, custos fixos totais de R$ 18.208,14/mês, ticket médio de R$ 52,00, custo variável de R$ 23,40 por venda (45%) e margem de contribuição unitária de R$ 28,60 (55%).
+- **Conclusão:** a viabilidade está condicionada à capacidade de atingir ou superar ~21 vendas diárias em um mercado maduro e disputado — o estudo mostra o volume necessário para cobrir os custos, mas não comprova, por si só, a existência de demanda suficiente. A diferenciação e a captura de fluxo nas porções do bairro com maior circulação e menor saturação de concorrentes são decisivas.
 
 ## Autor
 
