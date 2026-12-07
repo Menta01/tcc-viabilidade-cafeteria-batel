@@ -1,0 +1,13 @@
+parametro,valor,unidade,fonte
+area_m2,60,m2,TCC - area hipotetica
+preco_m2_comercial,70.20,R$/m2,Coleta ZAP/OLX ago/2026 (3 imoveis 80-120 m2)
+aluguel_mensal,4212.00,R$/mes,60 m2 x R$ 70.20
+outros_custos_fixos,13996.14,R$/mes,Gomes (2024)
+custos_fixos_totais,18208.14,R$/mes,Aluguel + outros custos fixos
+ticket_medio,52.00,R$,Gomes (2024)
+custo_variavel_unitario,23.40,R$,45% do ticket medio
+margem_contribuicao_unitaria,28.60,R$,55% do ticket medio
+ponto_equilibrio_vendas_mes,637,vendas/mes,Custos fixos / margem unitaria
+ponto_equilibrio_vendas_dia,21,vendas/dia,637 / 30
+ponto_equilibrio_faturamento_mes,33105.72,R$/mes,Custos fixos / 55%
+concorrentes_batel,21,estabelecimentos,Base de Alvaras Curitiba + validacao IPPUC
