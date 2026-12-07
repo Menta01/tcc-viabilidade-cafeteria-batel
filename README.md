@@ -42,9 +42,9 @@ Depois, abra `notebooks/tcc_batel.ipynb` (também roda no Google Colab).
 
 Os dados brutos não são redistribuídos neste repositório. Eles são baixados diretamente das fontes:
 
-- **Base de Alvarás:** Prefeitura de Curitiba, [Portal de Dados Abertos — Base de Alvarás](https://dadosabertos.curitiba.pr.gov.br/conjuntodado/detalhe/?chave=be211e1f-cff5-44cb-9aaa-1be6b9ec3811). Licença: [verificar e preencher].
-- **Perfil do bairro:** IPPUC, [Divisa de Bairros — Geodownloads](https://www.ippuc.org.br/geodownloads/geo.htm). Termos: [verificar e preencher].
-- **Índice FipeZAP Comercial:** [Fipe](https://www.fipe.org.br). Termos: [verificar e preencher]. Os valores usados são citados nas análises.
+- **Base de Alvarás:** Prefeitura de Curitiba, [Portal de Dados Abertos — Base de Alvarás](https://dadosabertos.curitiba.pr.gov.br/conjuntodado/detalhe/?chave=be211e1f-cff5-44cb-9aaa-1be6b9ec3811). Dados acessados por meio do Portal de Dados Abertos de Curitiba. O Portal de Dados Abertos de Curitiba e o órgão de onde foram acessados os dados não garantem sua autenticidade, qualidade, integridade e atualidade após terem sido disponibilizados para uso secundário.
+- **Perfil do bairro:** IPPUC, [Divisa de Bairros — Geodownloads](https://www.ippuc.org.br/geodownloads/geo.htm). O shapefile foi usado apenas para validar a localização dos estabelecimentos dentro do bairro e não é redistribuído neste repositório.
+- **Índice FipeZAP Comercial:** [Fipe](https://www.fipe.org.br). Usado apenas como referência (valor residencial do Batel, jan/2026, R$ 51,10/m²), citado com a fonte. Nenhum dado do FipeZAP é redistribuído neste repositório. O valor comercial usado no cálculo (R$ 70,20/m²) veio de coleta manual de anúncios no ZAP Imóveis e na OLX, não da base do FipeZAP.
 
 ## Resultados
 
